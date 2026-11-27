@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Anguie ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffb6c9, #ffcce0, #ffe6ee);
+    font-family: 'Comic Sans MS', cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.card {
+    background: white;
+    max-width: 420px;
+    width: 100%;
+    padding: 25px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 35px #d94c7c55;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #ff4081;
+    font-size: 30px;
+}
+
+.foto {
+    width: 210px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 5px solid #ff9abb;
+    margin: 15px 0;
+}
+
+p {
+    color: #87405b;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+#sorpresa {
+    margin-top: 20px;
+    color: #e91e63;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    animation: subir 6s linear forwards;
+    pointer-events: none;
+}
+
+@keyframes subir {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Para Anguie ❤️</h1>
+
+    <div style="font-size:45px;">🥰🌹</div>
+
+    <img src="anguie.jpg" class="foto" alt="Anguie">
+
+    <p>
+    Mis ojitos de corcardo, tan grandes y tan bonitos. 😍
+    Me tienes enamorado, aunque a veces seas más renegona
+    que una máquina malograda. JAJAJA. 😂❤️
+    </p>
+
+    <p>
+    ¡Te quiero muchísimo, mi niña hermosa! 💗
+    </p>
+
+    <button onclick="mostrar()">NO TOQUES AQUÍ 😂❤️</button>
+
+    <div id="sorpresa"></div>
+
+    <p style="font-size:15px; margin-top:20px;">
+    Atentamente: tu enamorado que está bien loquito por ti. 🥰
+    </p>
+
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("sorpresa").innerHTML =
+    "🚨 ALERTA 🚨 Se ha detectado una mujer demasiado hermosa, con ojitos de corcardo y un enamorado que no sirve sin ella. 😂❤️ TE AMOOOOO.";
+
+    for(let i=0; i<25; i++) {
+        let h = document.createElement("div");
+        h.innerHTML = "❤️";
+        h.className = "heart";
+        h.style.left = Math.random()*100 + "vw";
+        h.style.fontSize = (20+Math.random()*25)+"px";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),6000);
+    }
+}
+</script>
+
+</body>
+</html>
